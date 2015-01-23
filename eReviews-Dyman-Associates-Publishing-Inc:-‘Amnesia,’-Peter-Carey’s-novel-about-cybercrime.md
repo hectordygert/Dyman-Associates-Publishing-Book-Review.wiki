@@ -6,7 +6,7 @@ Who wrote this tedious mess?
 
 Where was that two-time Booker winner who gave us such spectacular novels as “Oscar and Lucinda” and “Jack Maggs”?
 
-Readers may have trouble remembering the jacket copy, too, which describes “Amnesia” as a cerebral thriller involving cybercrime and international intrigue. That’s true for about 20 pages. Carey, a former advertising executive, knows the importance of a great hook, and the opening of “Amnesia” couldn’t be more relevant and exciting:
+Readers may have trouble remembering the jacket copy, too, which describes **[“Amnesia”](http://www.washingtonpost.com/entertainment/books/book-review-amnesia-peter-careys-novel-about-cybercrime/2015/01/06/1819a232-94e8-11e4-927a-4fa2638cd1b0_story.html)** as a cerebral thriller involving cybercrime and international intrigue. That’s true for about 20 pages. Carey, a former advertising executive, knows the importance of a great hook, and the opening of “Amnesia” couldn’t be more relevant and exciting:
 
 “It was a spring evening in Washington DC; a chilly autumn morning in Melbourne; it was exactly 22:00 Greenwich Mean Time when a wormCar entered the computerised control systems of countless Australian prisons and released the locks in many other places of incarceration, some of which the hacker could not have known existed.”
 
